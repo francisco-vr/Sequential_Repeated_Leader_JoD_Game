@@ -1,0 +1,40 @@
+
+{{ block content }}
+
+
+<table style="width: 100%; font-size: 24px;">
+     <colgroup>
+    <col style="width:70%">   <!-- question -->
+    <col style="width:30%">   <!-- answer -->
+  </colgroup>
+    <tr>
+        <td style="text-align: left;">
+            <p><strong>Con repecto a su lider en la primera parte del juego:</strong> Si tuviese que jugar otra vez y pudiese elegir al líder. ¿Reeligirías al líder que tuviste hoy?"</p>
+        </td>
+        <td style="display:flex; justify-content:flex-end; padding-right:5.5rem; padding-top:32px">
+            {{ form.reelection_leader1 }}
+        </td>
+    </tr>
+
+    <tr><td colspan="4"><br></td></tr>
+
+    <br>
+    <br>
+
+    <tr>
+        <td style="text-align: left;">
+            <p><strong>Con repecto a su lider en la segunda parte del juego:</strong> Si tuviese que jugar otra vez y pudiese elegir al líder. ¿Reeligirías al líder que tuviste hoy?"</p>
+        </td>
+            <td style="display:flex; justify-content:flex-end; padding-right:5.5rem; padding-top:32px">
+
+            {{ form.reelection_leader2 }}
+        </td>
+    </tr>
+</table>
+
+<br>
+<br> 
+
+{{ next_button }}
+
+{{ endblock }}

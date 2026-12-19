@@ -1,0 +1,44 @@
+{{ block title }}
+
+<h2><strong>Preguntas de percepción</strong></h2>
+
+{{ endblock }}
+
+
+
+{{ block content }}
+
+
+  
+        
+            <p><strong>Sobre tu pareja de juego en la primera parte: </strong>Señale qué sentimientos y/o pensamientos le inspira</p>
+
+            <br>
+        
+                    {{ form.comentario_otro1 }}
+
+            <br>
+            <br>
+        
+    
+            <p><strong>"Sobre tu pareja de juego en la segunda parte:</strong> Señale qué sentimientos y/o pensamientos le inspira</p>
+
+            <br>
+        
+            {{ form.comentario_otro2 }}
+            
+            <br>
+            <br>
+
+            <p><strong>"Si tiene algún comentario o pensamiento sobre este experimento, puede escribirlo aquí"</p>
+
+            <br>
+
+            {{ form.comentarios}}
+<br>
+<br>
+    
+{{ next_button }}
+
+
+{{ endblock }}
